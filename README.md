@@ -1,4 +1,4 @@
-# North SDK 1.2.0
+# Droid SDK 1.2.0
 
 Target: Linux x86_64.
 Python bindings: CPython 3.10, CPython 3.12. Use an interpreter matching an included binding.
